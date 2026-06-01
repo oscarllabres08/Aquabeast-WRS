@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Download Aquabeast WRS mobile apps for customers and sellers." />
+    <title>Aquabeast — App Downloads</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./logo.png" type="image/png" />
+  </head>
+  <body>
+    <div class="bg-shapes" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+
+    <main class="page">
+      <header class="hero">
+        <div class="logo-wrap">
+          <img class="logo" src="./logo.png" alt="Aquabeast logo" width="96" height="96" />
+        </div>
+        <p class="eyebrow">Aquabeast WRS</p>
+        <h1>Pure Water, On Your Phone</h1>
+        <p class="hero-sub">
+          Download the official Aquabeast apps for ordering water and managing your refilling station.
+        </p>
+      </header>
+
+      <div class="cards">
+        <article class="card card-customer">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 3c3.5 5 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.5-6 6-11Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <h2>Customer App</h2>
+          <p class="card-desc">Order purified water, track deliveries, and manage your account.</p>
+          <ul class="features">
+            <li>Place orders anytime</li>
+            <li>Track order status</li>
+            <li>Free for all customers</li>
+          </ul>
+          <a id="customerDownloadBtn" class="btn btn-primary" href="#">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M12 3v10m0 0 4-4m-4 4-4-4M5 21h14"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            Download Customer App
+          </a>
+          <span class="badge">Android APK</span>
+        </article>
+
+        <article class="card card-seller">
+          <div class="card-icon card-icon-locked" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <rect x="5" y="11" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.8" />
+              <path
+                d="M8 11V8a4 4 0 0 1 8 0v3"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <h2>Seller App</h2>
+          <p class="card-desc">For Aquabeast staff — manage orders, products, and sales reports.</p>
+
+          <form id="pinForm" class="pin-form">
+            <label for="sellerPinInput">Seller PIN</label>
+            <input
+              id="sellerPinInput"
+              type="password"
+              inputmode="numeric"
+              placeholder="Enter seller PIN"
+              autocomplete="off"
+            />
+            <button type="submit" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M8 11V8a4 4 0 0 1 8 0v3M5 11h14v10H5V11Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Unlock Download
+            </button>
+          </form>
+
+          <p id="pinMessage" class="message" aria-live="polite"></p>
+
+          <a id="sellerDownloadBtn" class="btn btn-primary hidden" href="#">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M12 3v10m0 0 4-4m-4 4-4-4M5 21h14"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            Download Seller App
+          </a>
+          <span class="badge badge-protected">PIN required</span>
+        </article>
+      </div>
+
+      <footer class="footer">
+        <p>Safe · Clean · Refreshing</p>
+        <p class="footer-muted">© Aquabeast Water Refilling Station</p>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
